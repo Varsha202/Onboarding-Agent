@@ -1,0 +1,31 @@
+employee_id,full_name,role_code,department,work_mode,joining_date,manager_id,email
+E001,Asha Raman,DEV,Engineering,Remote,2027-01-06,M01,hire1@example.com
+E002,Bala Raman,DATA,Analytics,Hybrid,2027-01-06,M02,hire2@example.com
+E003,Charu Raman,AI,Engineering,Office,2027-01-06,M03,hire3@example.com
+E004,Dev Raman,QA,Quality,Remote,2027-01-07,M04,hire4@example.com
+E005,Esha Raman,HR,People Operations,Hybrid,2027-01-07,M05,hire5@example.com
+E006,Farah Raman,DEV,Engineering,Office,2027-01-07,M01,hire6@example.com
+E007,Gokul Iyer,DATA,Analytics,Remote,2027-01-08,M02,hire7@example.com
+E008,Hari Iyer,AI,Engineering,Hybrid,2027-01-08,M03,hire8@example.com
+E009,Indu Iyer,QA,Quality,Office,2027-01-08,M04,hire9@example.com
+E010,Jai Iyer,HR,People Operations,Remote,2027-01-09,M05,hire10@example.com
+E011,Kavi Iyer,DEV,Engineering,Hybrid,2027-01-09,M01,hire11@example.com
+E012,Leela Iyer,DATA,Analytics,Office,2027-01-09,M02,hire12@example.com
+E013,Mani Kumar,AI,Engineering,Remote,2027-01-10,M03,hire13@example.com
+E014,Nila Kumar,QA,Quality,Hybrid,2027-01-10,M04,hire14@example.com
+E015,Om Kumar,HR,People Operations,Office,2027-01-10,M05,hire15@example.com
+E016,Priya Kumar,DEV,Engineering,Remote,2027-01-11,M01,hire16@example.com
+E017,Ravi Kumar,DATA,Analytics,Hybrid,2027-01-11,M02,hire17@example.com
+E018,Sara Kumar,AI,Engineering,Office,2027-01-11,M03,hire18@example.com
+E019,Tara Das,QA,Quality,Remote,2027-01-12,M04,hire19@example.com
+E020,Vimal Das,HR,People Operations,Hybrid,2027-01-12,M05,hire20@example.com
+E021,Asha Das,DEV,Engineering,Office,2027-01-12,M01,hire21@example.com
+E022,Bala Das,DATA,Analytics,Remote,2027-01-13,M02,hire22@example.com
+E023,Charu Das,AI,Engineering,Hybrid,2027-01-13,M03,hire23@example.com
+E024,Dev Das,QA,Quality,Office,2027-01-13,M04,hire24@example.com
+E025,Esha Rao,HR,People Operations,Remote,2027-01-14,M05,hire25@example.com
+E026,Farah Rao,DEV,Engineering,Hybrid,2027-01-14,M01,hire26@example.com
+E027,Gokul Rao,DATA,Analytics,Office,2027-01-14,M02,hire27@example.com
+E028,Hari Rao,AI,Engineering,Remote,2027-01-15,M03,hire28@example.com
+E029,Indu Rao,QA,Quality,Hybrid,2027-01-15,M04,hire29@example.com
+E030,Jai Rao,HR,People Operations,Office,2027-01-15,M05,hire30@example.com
