@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db*
+*.sqlite*
+node_modules/
+dist/
+.vscode/
+.idea/
+*.pem
+*.key
+*.log
+.DS_Store
