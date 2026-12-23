@@ -1,9 +1,0 @@
-employee_id,simulate,expected_result
-E001,Normal run,Five confirmed tasks then final HR review
-E002,L16 out of stock for this test. Offer L32 with manager approval,Wait for approval before reserving alternative
-E003,SEC101 fails once,4 of 5 confirmed. Retry only SEC101
-E004,Repeat hire event,One case and one equipment reservation
-E005,HR requests changes after all tasks succeed,Reopen flagged item and obtain fresh review
-E006,Cancel before joining,Stop pending work and verify cleanup
-E007,HR has not signed off,100 percent tasks complete but approval pending
-E008,Change role before joining,Replan and invalidate affected approvals

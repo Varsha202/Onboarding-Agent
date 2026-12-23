@@ -1,7 +1,0 @@
-course_id,course_name,active
-SEC101,Security awareness,True
-DEV101,Python Developer induction,True
-DATA101,Data Analyst induction,True
-AI101,AI Engineer induction,True
-QA101,QA Engineer induction,True
-HR101,HR Executive induction,True
